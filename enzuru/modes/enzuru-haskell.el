@@ -27,11 +27,12 @@
 
 ;; Packages
 
-(use-package haskell-ts-mode
+(use-package haskell-mode
+  :ensure t
   :defer t
-  :hook ((haskell-ts-mode . eglot-ensure))
-  :mode (("\\.hs$" . haskell-ts-mode)
-         ("\\.lhs$" . haskell-ts-mode))
+  :hook ((haskell-mode . eglot-ensure))
+  :mode (("\\.hs$" . haskell-mode)
+         ("\\.lhs$" . haskell-mode))
   :bind ((:map haskell-mode-map
                ("C-c d" . enzuru-haskell-hoogle))))
 
